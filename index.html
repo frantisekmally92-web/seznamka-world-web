@@ -101,6 +101,13 @@
     supabase.auth.onAuthStateChange(()=>refresh());
     refresh();
   }
-</script>
+const { data: adminRole } = await supabase
+  .from('user_roles')
+  .select('role')
+  .maybeSingle();
+
+if (adminRole?.role === 'admin') {
+  console.log('Administrátor přihlášen');
+                                }</script>
 </body>
 </html>
