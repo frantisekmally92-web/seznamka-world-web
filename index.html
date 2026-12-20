@@ -108,7 +108,7 @@ const { data: adminRole } = await supabase
 
 if (adminRole?.role === 'admin') {
   console.log('Administrátor přihlášen');
-   <section id="admin-panel" hidden>
+  document.getElementById('admin-panel').hidden = false; <section id="admin-panel" hidden>
   <h2>Administrace Seznamka World</h2>
   <h3>Správa profilů</h3>
   <div id="admin-profiles">Načítání profilů...</div>
